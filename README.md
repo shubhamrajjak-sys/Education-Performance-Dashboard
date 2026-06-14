@@ -18,3 +18,7 @@ This dashboard analyzes student performance, attendance, and resource utilizatio
 - Higher attendance leads to better marks.
 - Resource usage positively impacts performance.
 - Most students achieved passing grades.
+
+## Author
+- Shubham Rajjak
+- Founder, Mentormind AI
